@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Quiz section3 </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Écran de démarrage -->
+        <div id="start-screen" class="screen active">
+            <img src="interface1.jpg" alt="Background Image" class="screen-image">
+            <div class="menu-btn" id="start-menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="menu" id="start-menu">
+                <div class="menu-item" data-action="restart">Recommencer le Quiz</div>
+            </div>
+            <div class="overlay">
+                <h1>Bienvenue dans le Triage des Déchets </h1>
+                <p>Testez vos connaissances sur le triage sélectif et la protection de l'environnement avec nos quiz.</p>
+                <p>Vous devrez obtenir au moins 3/5 pour passer au niveau suivant.</p>
+                <button id="start-btn">Commencer </button>
+            </div>
+            <div class="level-box">Niveau 1</div>
+        </div>
+        
+        <!-- Écran du quiz -->
+        <div id="quiz-screen" class="screen">
+            <img src="routr.jpg" alt="Background Image" class="screen-image">
+            <span class="back-arrow" id="quiz-back">&#8592;</span>
+            <div class="menu-btn" id="quiz-menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="menu" id="quiz-menu">
+                <div class="menu-item" data-action="home">Retour à l'accueil</div>
+                <div class="menu-item" data-action="restart">Recommencer le Quiz</div>
+            </div>
+            <div class="level-box">Niveau 1</div>
+            <div class="progress-bar">
+                <div class="progress-bar-fill" id="progress-bar-fill"></div>
+            </div>
+            <div class="question-container">
+                <div class="question-text" id="question-text">Question</div>
+                <div class="options-container" id="options-container">
+                    <div class="option" data-index="0">Option 1</div>
+                    <div class="option" data-index="1">Option 2</div>
+                    <div class="option" data-index="2">Option 3</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Écran des résultats -->
+        <div id="result-screen" class="screen">
+            <img src="routr.jpg" alt="Background Image" class="screen-image">
+            <span class="back-arrow" id="result-back">&#8592;</span>
+            <div class="menu-btn" id="result-menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="menu" id="result-menu">
+                <div class="menu-item" data-action="home">Retour à l'accueil</div>
+                <div class="menu-item" data-action="restart">Recommencer le Quiz</div>
+            </div>
+            <div class="overlay">
+                <h2>Résultats </h2>
+                <div class="score" id="final-score">0/5</div>
+                <div class="message" id="result-message">Message</div>
+                <button id="restart-btn">Recommencer</button>
+                <div class="next-level" id="next-level">Niveau 2</div>
+            </div>
+            <div class="level-box">Niveau 1</div>
+        </div>
+
+        <!-- Écran du niveau 2 (temporaire) -->
+        <div id="level2-screen" class="screen">
+            <img src="routr.jpg" alt="Background Image" class="screen-image">
+            <span class="back-arrow" id="level2-back">&#8592;</span>
+            <div class="menu-btn" id="level2-menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="menu" id="level2-menu">
+                <div class="menu-item" data-action="home">Retour à l'accueil</div>
+                <div class="menu-item" data-action="restart">Recommencer le Quiz</div>
+            </div>
+            <div class="overlay">
+                <h2>Niveau 2 </h2>
+                <p>Ce niveau est en développement. Revenez bientôt pour de nouvelles aventures !</p>
+                <button id="level2-back-btn">Retour</button>
+            </div>
+            <div class="level-box">Niveau 2</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
